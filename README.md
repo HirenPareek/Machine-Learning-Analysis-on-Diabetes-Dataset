@@ -163,11 +163,9 @@ The figures below are included in the `assets/` folder and are referenced with r
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repository>.git
-cd <your-repository>
+git clone https://github.com/HirenPareek/Machine-Learning-Analysis-on-Diabetes-Dataset.git
+cd Machine-Learning-Analysis-on-Diabetes-Dataset
 ```
-
-Replace the placeholders with your GitHub username and repository name.
 
 ### 2. Create and activate a virtual environment (recommended)
 
