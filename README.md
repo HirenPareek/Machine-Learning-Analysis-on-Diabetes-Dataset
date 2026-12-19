@@ -230,5 +230,3 @@ Run the notebook cells from top to bottom to reproduce the analysis and visualiz
 - The notebook evaluates several different learning tasks. Regression, classification, PCA, and clustering scores measure different things and should not be compared directly.
 
 ## License
-
-No license is specified in the supplied notebook. Add a `LICENSE` file before treating this repository as open source.
